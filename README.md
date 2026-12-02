@@ -1,4 +1,4 @@
-# Lyftr AI — Full-Stack AI Chatbot with LiteLLM Gateway
+# chatbot AI — Full-Stack AI Chatbot with LiteLLM Gateway
 
 A production-ready full-stack AI chatbot application featuring a React (Vite) frontend, FastAPI backend, SQLite conversation persistence, LiteLLM AI Gateway integration with automatic multi-key failover, sub-millisecond response caching, per-request token and latency telemetry, and dynamic failure simulation.
 
